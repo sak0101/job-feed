@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: job-feed-api
+    runtime: python
+    buildCommand: "echo no deps"
+    startCommand: "python app.py"
